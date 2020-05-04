@@ -1,3 +1,4 @@
+# Prometheus
 Blocky can optionally export metrics for [Prometheus](https://prometheus.io/). 
 
 
@@ -11,3 +12,12 @@ Following metrics will be exported:
 | blocky_request_duration_ms_bucket | Request duration histogram, partitioned by response type (Blocked, cached, etc)  |
 | blocky_response_total             | Number of responses, partitioned by response type (Blocked, cached, etc), DNS response code, and reason |
 | blocky_blocking_enabled           | 1 if blocking is enabled, 0 otherwise |
+
+# Grafana
+Example [Grafana](https://grafana.com/) dashboard definition [as JSON](https://github.com/0xERR0R/blocky/blob/master/docs/blocky-grafana.json)
+![grafana-dashboard](https://github.com/0xERR0R/blocky/raw/master/docs/grafana-dashboard.png).
+
+This dashboard shows all relevant statistics and allows to enable and disable the blocking status.
+
+## Grafana configuration
+Please install `grafana-piechart-panel` and set [disable-sanitize-html](https://grafana.com/docs/grafana/latest/installation/configuration/#disable-sanitize-html) in config or as env to use control buttons to enable/disable the blocking status.
