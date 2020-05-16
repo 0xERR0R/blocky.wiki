@@ -20,4 +20,4 @@ Example [Grafana](https://grafana.com/) dashboard definition [as JSON](https://g
 This dashboard shows all relevant statistics and allows to enable and disable the blocking status.
 
 ## Grafana configuration
-Please install `grafana-piechart-panel` and set [disable-sanitize-html](https://grafana.com/docs/grafana/latest/installation/configuration/#disable-sanitize-html) in config or as env to use control buttons to enable/disable the blocking status.
+Please install `grafana-piechart-panel` and set [disable-sanitize-html](https://grafana.com/docs/grafana/latest/installation/configuration/#disable-sanitize-html) in config or as env to use control buttons to enable/disable the blocking status. Check this [repo](https://github.com/0xERR0R/blocky-grafana-prometheus-example) for example configuration.
