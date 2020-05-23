@@ -1,5 +1,7 @@
 If blocky is reachable from the internet, you should configure HTTPS for HTTP endpoints (REST API, Prometheus, ...). For DNS over HTTPS (DoH) the encryption is mandatory.
 
+# Docker
+
 For docker setup it is recommended to use reverse proxy (Traefik, Caddy, Nginx, ...) to manage and renew certificates.
 
 # Example: Manual setup for Let's encrypt and DuckDNS
