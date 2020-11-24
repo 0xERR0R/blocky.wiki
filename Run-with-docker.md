@@ -3,6 +3,10 @@
 docker run --name blocky -v /path/to/config.yml:/app/config.yml -p 4000:4000 -p 55555:55555/udp spx01/blocky
 ```
 
+## alternative registry
+
+Blocky docker images are deployed to DockerHub (spx01/blocky) and GitHub Container Registry (ghcr.io/0xerr0r/blocky)
+
 # Docker-compose
 ```yaml
 version: "2.1"
