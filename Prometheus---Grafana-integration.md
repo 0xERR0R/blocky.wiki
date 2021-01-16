@@ -12,6 +12,11 @@ Following metrics will be exported:
 | blocky_request_duration_ms_bucket | Request duration histogram, partitioned by response type (Blocked, cached, etc)  |
 | blocky_response_total             | Number of responses, partitioned by response type (Blocked, cached, etc), DNS response code, and reason |
 | blocky_blocking_enabled           | 1 if blocking is enabled, 0 otherwise |
+| blocky_cache_entry_count          | Number of entries in cache |
+| blocky_cache_hit_count / blocky_cache_miss_count | Cache hit/miss counters |
+| blocky_prefetch_count | Amount of prefetched DNS responses |
+| blocky_prefetch_domain_name_cache_count | Amount of domain names being prefetched |
+
 
 # Grafana
 Example [Grafana](https://grafana.com/) dashboard definition [as JSON](https://github.com/0xERR0R/blocky/blob/master/docs/blocky-grafana.json)
