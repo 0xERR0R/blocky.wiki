@@ -8,7 +8,7 @@ For docker setup it is recommended to use reverse proxy (Traefik, Caddy, Nginx, 
 
 This example shows, how to use Let's encrypt certificate with DuckDNS free domain (DNS challenge) with blocky.
 
-- register domain by DuckDNS
+- register domain at DuckDNS
 - install certbot
 - execute `sudo certbot certonly --manual --preferred-challenges=dns`
 - answer all questions, you will be asked to set the TXT record: execute `https://www.duckdns.org/update?domains={DOMAIN}&token={TOKEN}&txt={RECORD}&verbose=true`
